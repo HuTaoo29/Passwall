@@ -16,3 +16,5 @@ DOMAIN-SUFFIX,amtd.com
 DOMAIN-SUFFIX,optionsxpress.com
 DOMAIN-SUFFIX,scottrade.com
 DOMAIN-SUFFIX,dafgiving360.org
+IP-CIDR,162.93.0.0/16,no-resolve
+IP-CIDR,74.114.36.0/22,no-resolve
