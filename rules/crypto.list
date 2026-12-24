@@ -39,6 +39,7 @@ DOMAIN-KEYWORD,okex
 
 # ========== Bybit ==========
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.global
 DOMAIN-SUFFIX,bybit.me
 DOMAIN-SUFFIX,bybit.cloud
